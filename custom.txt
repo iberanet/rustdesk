@@ -1,0 +1,5 @@
+app-name=Iberanet Soporte
+hide-network-settings=Y
+hide-server-settings=Y
+hide-proxy-settings=Y
+hide-websocket-settings=Y
